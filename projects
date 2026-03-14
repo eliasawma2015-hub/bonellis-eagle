@@ -1,0 +1,16 @@
+local eagle = script.Parent
+local bodyVelocity = Instance.new("BodyVelocity")
+
+bodyVelocity.MaxForce = Vector3.new(4000,4000,4000)
+bodyVelocity.Parent = eagle
+
+while true do
+    
+    local randomX = math.random(-50,50)
+    local randomZ = math.random(-50,50)
+    
+    bodyVelocity.Velocity = Vector3.new(randomX,10,randomZ)
+    
+    wait(3)
+
+end
